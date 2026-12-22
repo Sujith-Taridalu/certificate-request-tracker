@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificate Requests</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Certificates Information</h1>
+      <p class="subtitle">Manage and submit certificate requests</p>
+
+      <section class="card">
+        <h3>Current Certificates</h3>
+
+        <button id="loadBtn" class="primary-btn">Load Requests</button>
+
+        <ul id="requestList"></ul>
+      </section>
+
+      <section class="card">
+        <h3>Submit New Certificate</h3>
+
+        <form id="certForm">
+          <label for="domainInput">Domain</label>
+          <input
+            type="text"
+            id="domainInput"
+            name="domain"
+            placeholder="example.com"
+            required
+          />
+
+          <label for="statusInput">Status</label>
+          <input
+            type="text"
+            id="statusInput"
+            name="status"
+            placeholder="pending"
+            required
+          />
+
+          <button id="submitBtn" class="primary-btn" type="submit">
+            Submit
+          </button>
+        </form>
+      </section>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
